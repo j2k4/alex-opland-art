@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Opland Art</title>
+    <meta name="description" content="Discover unique original paintings by Alex Opland. Browse our collection of contemporary art pieces available for purchase.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <nav class="nav">
+          <div class="nav-brand">
+            <h1>Alex Opland Original Paintings & Art</h1>
+            <p class="tagline">Unique pieces crafted with passion and creativity</p>
+          </div>
+          <div class="nav-links">
+            <a href="#" class="nav-link" onclick="openAboutModal()">
+              <i class="fas fa-user"></i>
+              About
+            </a>
+            <a href="#" class="nav-link" onclick="openContactModal()">
+              <i class="fas fa-envelope"></i>
+              Contact
+            </a>
+          </div>
+        </nav>
+      </header>
+
+      <main class="main">
+        <section id="gallery" class="gallery">
+          <div class="gallery-grid" id="gallery-grid">
+            <!-- Artworks will be loaded here -->
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>&copy; 2026 Alex Opland Art. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <!-- Modal for artwork details -->
+    <div id="artwork-modal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-body" id="modal-body">
+          <!-- Artwork details will be loaded here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="about-modal" class="modal">
+      <div class="modal-content about-modal-content">
+        <span class="modal-close" onclick="closeAboutModal()">&times;</span>
+        <div class="modal-body">
+          <div class="about-content">
+            <h3>About the Artist</h3>
+            <div class="about-layout">
+              <div class="about-photo">
+                <img src="/images/artist-portrait.jpg" alt="Alex Opland" class="artist-photo">
+              </div>
+              <div class="about-text">
+                <p>Alex Opland is a Dallas-based artist whose work captures the vibrant, transient beauty of nature through rich oil on canvas. Specializing in expressive floral compositions, his paintings explore the interplay of light, shadow, and texture, inviting viewers to pause and appreciate the organic details often overlooked in daily life.</p>
+                
+                <p>Working from his home studio in Dallas, Alex balances his artistic practice with his devotion to his family as a husband and father. This grounding in home life often finds its way into his work, bringing a sense of intimacy and quiet observation to his botanical pieces.</p>
+                
+                <p>Whether capturing the dramatic bloom of a midnight garden or the subtle grace of a spring bouquet, Alex's work is a celebration of life's natural rhythms and the enduring power of beauty.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

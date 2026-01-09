@@ -1,0 +1,102 @@
+[
+  {
+    "id": "artwork-001",
+    "title": "Midnight Bloom",
+    "medium": "Oil on Canvas",
+    "dimensions": "48\" x 60\"",
+    "price": "Inquire",
+    "description": "Rich, dark floral composition exploring the contrast between shadow and vibrant life.",
+    "image": "/images/oplandart-1.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-002",
+    "title": "Crimson Cascade",
+    "medium": "Oil on Canvas",
+    "dimensions": "36\" x 48\"",
+    "price": "Inquire",
+    "description": "A sweeping movement of red petals and organic forms descending through the canvas.",
+    "image": "/images/oplandart-2.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-003",
+    "title": "Ethereal Garden",
+    "medium": "Oil on Canvas",
+    "dimensions": "40\" x 40\"",
+    "price": "Inquire",
+    "description": "Soft light filtering through a dreamlike garden arrangement.",
+    "image": "/images/oplandart-3.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-004",
+    "title": "Velvet Petals",
+    "medium": "Oil on Canvas",
+    "dimensions": "30\" x 40\"",
+    "price": "Inquire",
+    "description": "Textural study of floral surfaces with deep, saturated colors.",
+    "image": "/images/oplandart-4.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-005",
+    "title": "Forgotten Bouquet",
+    "medium": "Oil on Canvas",
+    "dimensions": "24\" x 36\"",
+    "price": "Inquire",
+    "description": "A nostalgic stillness captured in oil, evoking memory and floral persistence.",
+    "image": "/images/oplandart-5.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-006",
+    "title": "Spring's Awakening",
+    "medium": "Oil on Canvas",
+    "dimensions": "48\" x 48\"",
+    "price": "Inquire",
+    "description": "Bright and energetic brushwork signaling the return of growth and color.",
+    "image": "/images/oplandart-6.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-007",
+    "title": "Silent Nature",
+    "medium": "Oil on Canvas",
+    "dimensions": "36\" x 36\"",
+    "price": "Inquire",
+    "description": "A quiet, meditative piece focusing on the subtle interplay of greens and earth tones.",
+    "image": "/images/oplandart-7.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-008",
+    "title": "Golden Hour Flora",
+    "medium": "Oil on Canvas",
+    "dimensions": "40\" x 60\"",
+    "price": "Inquire",
+    "description": "Captured in the warm glow of late afternoon light.",
+    "image": "/images/oplandart-8.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-009",
+    "title": "Wild Growth",
+    "medium": "Oil on Canvas",
+    "dimensions": "30\" x 30\"",
+    "price": "Inquire",
+    "description": "Untamed natural forms expressing freedom and chaotic beauty.",
+    "image": "/images/oplandart-9.jpg",
+    "available": true
+  },
+  {
+    "id": "artwork-010",
+    "title": "Floral Abstract I",
+    "medium": "Oil on Canvas",
+    "dimensions": "20\" x 20\"",
+    "price": "Inquire",
+    "description": "An intimate study abstracting the essential shapes of blooming flowers.",
+    "image": "/images/oplandart-10.jpg",
+    "available": true
+  }
+]
